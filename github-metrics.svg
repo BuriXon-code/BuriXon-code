@@ -399,7 +399,7 @@
                                     </svg>
                                     <div class="name">
                                         <span>BuriXon-code/plasma-screen-rotation</span>
-                                        <span>created 18 hours ago</span>
+                                        <span>created 21 hours ago</span>
                                     </div>
                                 </div>
                                 <div class="field description">A small set of tools for controlling screen rotation on KDE Plasma 6, with a dedicated rotation suggestion button for devices with an orientation sensor.</div>
@@ -2307,7 +2307,7 @@
             </section>
             <footer>
                 <span>These metrics include private contributions</span>
-                <span>Last updated 29 Dec 2026, 18:42:59 (timezone Europe/Warsaw) with lowlighter/metrics@3.35.0-beta</span>
+                <span>Last updated 29 Dec 2026, 21:23:04 (timezone Europe/Warsaw) with lowlighter/metrics@3.35.0-beta</span>
             </footer>
         </div>
         <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
