@@ -38,11 +38,11 @@ jobs:
           plugin_isocalendar_duration: half-year  
           # REPOSITORIES
           plugin_repositories: yes  
-          plugin_repositories_featured: micro-retab-plugin, spideko, mod_doscontrol, Termux-WiFi-map, termux-login, typecat
+          plugin_repositories_featured: plasma-screen-rotation, spideko, mod_doscontrol, Termux-WiFi-map, typecat, MockGPS
           # HABITS              
-          plugin_habits: yes
-          plugin_habits_facts: yes
-          plugin_habits_charts: no
+          # plugin_habits: yes
+          # plugin_habits_facts: yes
+          # plugin_habits_charts: no
           # FOLLOWUP  
           plugin_followup: yes  
           plugin_followup_sections: repositories  
@@ -224,4 +224,3 @@ jobs:
           plugin_pagespeed: yes  
           plugin_pagespeed_token: ${{ secrets.PAGESPEED_TOKEN }}  
           plugin_pagespeed_url: https://burixon.dev/
-
